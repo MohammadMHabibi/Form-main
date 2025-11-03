@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 10vh, 0, 0, 5vw;
+    background-color: rgb(254, 255, 168);
+    width: 20vw;
+    height: 40vh;
+    box-shadow: 10px 10px 8px #a3a3a3;
+    margin-top: 80px;
+}
+input{
+    border-radius: 50px;
+    outline: none;
+    width: 200px;
+    height: 30px;
+    padding-left: 5px;
+}
